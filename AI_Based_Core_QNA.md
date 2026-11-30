@@ -120,5 +120,8 @@
              - Precision=Correct selection
              - Recall=Tool wasn't missed
              - Human Evaluation=Pass
+      ## Threat Modelling in AI
+       - AI threat modeling is the structured process of identifying how AI systems can fail or be exploited, who might attack them, and what the impact would be.
+       - Unlike conventional threat modeling—which focuses on deterministic code and network boundaries—AI threat modeling accounts for probabilistic outputs, natural-language instructions, training data, and autonomous agent actions. 
                 
                
