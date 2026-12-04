@@ -123,5 +123,11 @@
       ## Threat Modelling in AI
        - AI threat modeling is the structured process of identifying how AI systems can fail or be exploited, who might attack them, and what the impact would be.
        - Unlike conventional threat modeling—which focuses on deterministic code and network boundaries—AI threat modeling accounts for probabilistic outputs, natural-language instructions, training data, and autonomous agent actions. 
+     ## Splunk monitoring Tool
+      - Splunk offers a few different monitoring tools depending on whether you are tracking cloud infrastructure, application performance, IT services, or the health of your own Splunk deployment
+     ## Arize AX
+     - Arize AX (short for The Agent Experience) is an AI observability, evaluation, and improvement platform developed by Arize AI.
+     - It is designed to help engineering teams monitor, debug, and optimize large language models (LLMs), AI agents, and machine learning (ML) models in production.
+
                 
                
